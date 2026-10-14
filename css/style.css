@@ -13,8 +13,8 @@ html {
 .hero-intro h1,
 .section-title,
 .barber-card-content h2 {
-  font-family: 'Libre Caslon Text', serif;
-  letter-spacing: 1px;
+  font-family: 'UnifrakturMaguntia', cursive;
+  letter-spacing: 0.5px;
 }
 
 /* Base Body Typography (Montserrat) */
@@ -104,14 +104,17 @@ body {
   gap: 0.5rem;
 }
 
+/* style.css */
 .logo {
-  font-size: 0.95rem;
-  font-weight: 800;
-  letter-spacing: 1.5px;
+  font-family: 'UnifrakturMaguntia', cursive;
   color: var(--text-main);
   text-decoration: none;
-  text-transform: uppercase;
+  text-transform: none; /* Crucial so Title Case displays properly */
   white-space: nowrap;
+  
+  /* Current clamp and styling */
+  font-size: clamp(1.4rem, 3.5vw, 2.75rem);
+  letter-spacing: 0.5px;
 }
 
 .nav-menu {
