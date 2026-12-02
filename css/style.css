@@ -13,8 +13,8 @@ html {
 .hero-intro h1,
 .section-title,
 .barber-card-content h2 {
-  font-family: 'UnifrakturMaguntia', cursive;
-  letter-spacing: 0.5px;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 400;
 }
 
 /* Base Body Typography (Montserrat) */
@@ -106,7 +106,7 @@ body {
 
 /* style.css */
 .logo {
-  font-family: 'UnifrakturMaguntia', cursive;
+  font-family: "Josefin Sans", sans-serif;
   color: var(--text-main);
   text-decoration: none;
   text-transform: none; /* Crucial so Title Case displays properly */
